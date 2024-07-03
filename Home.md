@@ -1,6 +1,6 @@
 #TOC 
-1.[Naslov ovog dokumenta](#Naslov-ovog-dokumenta)
-2.[Podnaslov ovog dokumenta](#Podnaslov-ovog-dokumenta)
+1. [Naslov ovog dokumenta](#Heading-1)
+2. [Podnaslov ovog dokumenta](#Heading-2)
 
 
 # Heading 1
@@ -13,7 +13,7 @@ No.|Data type|Description|
 2|Text|sve skupa|
 3|Boolean|crno bijelo|
 
-## Heading2
+## Heading 2
 ### Heading 3
 
 Welcome to the writing_samples wiki!
