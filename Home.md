@@ -1,5 +1,5 @@
 #TOC 
-1.[Naslov ovog dokumenta](#Naslov-ovog-dokumenta)
+1.[Naslov ovog dokumenta](#Heading1)
 2.[Podnaslov ovog dokumenta](#Podnaslov-ovog-dokumenta)
 
 
