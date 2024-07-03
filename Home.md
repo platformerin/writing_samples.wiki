@@ -14,6 +14,8 @@ No.|Data type|Description|
 3|Boolean|crno bijelo|
 
 ## Heading 2
+Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.
+
 ### Heading 3
 
 Welcome to the writing_samples wiki!
