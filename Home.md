@@ -1,3 +1,8 @@
+#TOC 
+1.[Naslov ovog dokumenta](#Naslov-ovog-dokumenta)
+2.[Podnaslov ovog dokumenta](#Podnaslov-ovog-dokumenta)
+
+
 # Heading 1
 Some text text text tet.Some text text text tet.
 Some text text text tet. Some text text text tet.
