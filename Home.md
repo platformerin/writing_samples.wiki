@@ -2,7 +2,7 @@
 Some text text text tet.Some text text text tet.
 Some text text text tet. Some text text text tet.
 Some text text text tet.
-https://github.com/platformerin/writing_samples/blob/main/IMG_0002_1.jpg
+![neka fotka] https://github.com/platformerin/writing_samples/blob/main/IMG_0002_1.jpg
 No.|Data type|Description|
 ---|---|---|
 1|Integer|puni broj|
