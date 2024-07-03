@@ -2,11 +2,13 @@
 Some text text text tet.Some text text text tet.
 Some text text text tet. Some text text text tet.
 Some text text text tet.
+
 No.|Data type|Description|
 ---|---|---|
 1|Integer|puni broj|
 2|Text|sve skupa|
 3|Boolean|crno bijelo|
+
 ## Heading2
 ### Heading 3
 
