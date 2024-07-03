@@ -1,6 +1,6 @@
 #TOC 
-1. [Naslov ovog dokumenta](#Heading-1)
-2. [Podnaslov ovog dokumenta](#Heading-2)
+1. [Heading 1](#Heading-1)
+2. [Heading 2](#Heading-2)
 
 
 # Heading 1
