@@ -26,5 +26,5 @@ Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of t
 
 ### Heading 3
 
-Welcome to the writing_samples wiki!
+###Welcome to the writing_samples wiki!
 [ovo je  text koji je moguce kliknuti pa poslati email](mailto:marina.kovacevic19@gmail.com)
