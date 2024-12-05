@@ -5,7 +5,7 @@
 
 
 # Introduction
-This document describes the product and its usage in the overall system.
+This document describes the functionalities of the product and its integration in the overall system.
 No.|Data type|Description|
 ---|---|---|
 1|Integer|whole number|
