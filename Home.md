@@ -8,9 +8,9 @@
 This document describes the product and its usage in the overall system.
 No.|Data type|Description|
 ---|---|---|
-1|Integer|puni broj|
-2|Text|sve skupa|
-3|Boolean|crno bijelo|
+1|Integer|whole number|
+2|Text|textual type|
+3|Boolean|either true or false|
 
 ## Product Description
 The product is compact electrical connection box that uses standardized fieldbus interface to connect to another product and to control the operating system. The product is designed to be used with the other product only. 
