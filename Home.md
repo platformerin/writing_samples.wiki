@@ -4,18 +4,16 @@
 3. [Heading 3](#welcome-to-the-writing-samples-wiki)
 
 
-# Heading 1
-Some text text text tet.Some text text text tet.
-Some text text text tet. Some text text text tet.
-Some text text text tet.
+# Introduction
+This document describes the product and its usage in the overall system.
 No.|Data type|Description|
 ---|---|---|
 1|Integer|puni broj|
 2|Text|sve skupa|
 3|Boolean|crno bijelo|
 
-## Heading 2
-Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.
+## Product Description
+The product is compact electrical connection box that uses standardized fieldbus interface to connect to another product and to control the operating system. The product is designed to be used with the other product only.
 
 <div align=”left”>
 <a href="https://www.youtube.com/watch?v=u1V8YRJnr4Q">
@@ -30,10 +28,11 @@ Waste of time.Waste of time.Waste of time.Waste of time.Waste of time.Waste of t
 
 
 
-### Heading 3
-fkdlfkdsfofkdld
-dfdfdfdfdfdf
-dfdfs
+## Intended Use
+The product is intended to be used in an industrial environment mainly in manufacturing processes or for process control.
+It is intended to provide user with simple and affordable control of one or more scan systems simultaneously.
+It provides single point of entry for all safety and communication relevant data transfer. 
+
 ### Welcome to the writing samples wiki
 
 [ovo je  text koji je moguce kliknuti pa poslati email](mailto:marina.kovacevic19@gmail.com)
