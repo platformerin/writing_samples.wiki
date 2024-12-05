@@ -37,4 +37,4 @@ It provides single point of entry for all safety and communication relevant data
 
 ### Welcome to the writing samples wiki
 
-[ovo je  text koji je moguce kliknuti pa poslati email](mailto:marina.kovacevic19@gmail.com)
+[Contact me via email](mailto:marina.kovacevic19@gmail.com)
