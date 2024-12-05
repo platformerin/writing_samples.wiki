@@ -13,7 +13,9 @@ No.|Data type|Description|
 3|Boolean|crno bijelo|
 
 ## Product Description
-The product is compact electrical connection box that uses standardized fieldbus interface to connect to another product and to control the operating system. The product is designed to be used with the other product only.
+The product is compact electrical connection box that uses standardized fieldbus interface to connect to another product and to control the operating system. The product is designed to be used with the other product only. 
+The following image shows the product overview with its relevant connections:
+
 
 <div align=”left”>
 <a href="https://www.youtube.com/watch?v=u1V8YRJnr4Q">
